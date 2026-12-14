@@ -60,12 +60,12 @@
     "publish": "vsce publish"
   },
   "devDependencies": {
-    "@biomejs/biome": "2.6.10",
-    "@microlink/react-json-view": "1.31.53",
-    "@types/node": "24.19.4",
-    "@types/react": "19.3.3",
+    "@biomejs/biome": "2.6.11",
+    "@microlink/react-json-view": "1.31.58",
+    "@types/node": "24.19.5",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@types/vscode": "1.146.0",
+    "@types/vscode": "1.150.0",
     "@types/vscode-notebook-renderer": "1.72.4",
     "@vscode/vsce": "4.1.1",
     "esbuild": "0.28.2",
