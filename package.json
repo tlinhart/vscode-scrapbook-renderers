@@ -62,7 +62,7 @@
   "devDependencies": {
     "@biomejs/biome": "2.6.11",
     "@microlink/react-json-view": "1.31.58",
-    "@types/node": "24.19.5",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@types/vscode": "1.150.0",
